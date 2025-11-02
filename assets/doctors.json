@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Priya Sharma",
+    "specialization": "Cardiologist",
+    "rating": 4.7,
+    "latitude": 28.6139,
+    "longitude": 77.2090,
+    "clinic_address": "123 Heart St, New Delhi",
+    "distance_km": 2.5,
+    "about": "Experienced cardiologist with 10+ years"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rajesh Gupta",
+    "specialization": "Dermatologist",
+    "rating": 4.4,
+    "latitude": 28.6200,
+    "longitude": 77.2100,
+    "clinic_address": "45 Skin Ave, New Delhi",
+    "distance_km": 3.1,
+    "about": "Skin specialist focusing on acne and eczema"
+  }
+]
